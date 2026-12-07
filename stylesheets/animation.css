@@ -1,0 +1,10 @@
+.moon--large{animation:moon-pulse 8s ease-in-out infinite alternate}
+.eye-art{animation:eye-flicker 7s steps(1,end) infinite}
+.intro-copy h1,.camera-copy h2,.outro-copy h2{animation:text-jitter 6s infinite}
+.scanline{animation:scan 12s linear infinite}
+@keyframes moon-pulse{from{transform:scale(.98);opacity:.72}to{transform:scale(1.04);opacity:1}}
+@keyframes eye-flicker{0%,94%,97%,100%{opacity:1}95%,96%{opacity:.55;filter:contrast(1.7) hue-rotate(-20deg)}}
+@keyframes text-jitter{0%,92%,94%,100%{transform:translateX(0)}93%{transform:translateX(2px)}95%{transform:translateX(-2px)}}
+@keyframes scan{from{transform:translateY(-3%)}to{transform:translateY(3%)}}
+.poster.glitch-burst .code-layer--red{transform:translateX(3px);filter:blur(.35px)}
+.poster.glitch-burst .code-layer--bright{transform:translateX(-2px)}
