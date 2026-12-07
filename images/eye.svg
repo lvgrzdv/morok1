@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" fill="none">
+<defs><radialGradient id="iris"><stop stop-color="#fff"/><stop offset=".18" stop-color="#e6d9d4"/><stop offset=".42" stop-color="#a51c2b"/><stop offset=".72" stop-color="#28070d"/><stop offset="1" stop-color="#050505"/></radialGradient><filter id="glow"><feGaussianBlur stdDeviation="13"/></filter></defs>
+<path d="M35 220C155 70 292 30 450 30s295 40 415 190C745 370 608 410 450 410S155 370 35 220Z" stroke="#f4eee9" stroke-width="3" opacity=".8"/>
+<path d="M35 220C155 70 292 30 450 30s295 40 415 190C745 370 608 410 450 410S155 370 35 220Z" stroke="#ff263b" stroke-width="15" opacity=".22" filter="url(#glow)"/>
+<path d="M90 220C195 112 316 78 450 78s255 34 360 142c-105 108-226 142-360 142S195 328 90 220Z" fill="#080808" stroke="#bdb6b2" stroke-width="2"/>
+<circle cx="450" cy="220" r="132" fill="url(#iris)" stroke="#ff263b" stroke-width="3"/>
+<circle cx="450" cy="220" r="65" fill="#030303"/>
+<circle cx="425" cy="190" r="22" fill="#fff" opacity=".8"/>
+<path d="M450 88V352M318 220H582M357 127L543 313M543 127L357 313" stroke="#ff263b" stroke-width="1" opacity=".24"/>
+<path d="M35 220C155 70 292 30 450 30s295 40 415 190" stroke="#fff" stroke-width="8" opacity=".08"/>
+</svg>
