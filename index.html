@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="MOROK — interactive digital poster.">
+  <title>MOROK — Web Poster</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="poster" id="poster">
+    <div class="noise" aria-hidden="true"></div>
+    <div class="code-field" id="code-field" aria-hidden="true">
+      <div class="code-layer code-layer--red" id="digits-red"></div>
+      <div class="code-layer code-layer--bright" id="digits-bright"></div>
+      <div class="code-layer code-layer--mid" id="digits-mid"></div>
+      <div class="code-layer code-layer--dim" id="digits-dim"></div>
+    </div>
+
+    <header class="topbar">
+      <a class="wordmark" href="#top" aria-label="Morok — наверх">M<span>O</span>ROK</a>
+      <span class="topbar__index">DIGITAL ART / 001</span>
+      <button class="glitch-toggle" id="glitch-toggle" type="button" aria-pressed="true">
+        <span class="status-dot"></span><span class="toggle-label">GLITCH: ON</span>
+      </button>
+    </header>
+
+    <section class="scene scene--intro" id="top" aria-label="Вступление">
+      <div class="scene__meta"><span>01 — 06</span><span>THE SIGNAL IS EVERYWHERE</span></div>
+      <div class="horizon horizon--one"></div>
+      <div class="moon moon--large"></div>
+      <div class="moon moon--small"></div>
+      <div class="ridge ridge--back"></div>
+      <div class="ridge ridge--front"></div>
+      <div class="intro-copy">
+        <p class="eyebrow">A STUDY OF DIGITAL OBSCURITY</p>
+        <h1 data-text="MOROK">MOROK</h1>
+        <p class="intro-copy__sub">LOOK CLOSER<span>_</span></p>
+      </div>
+      <div class="vertical-note">NO SIGNAL / NO ESCAPE / NO SIGNAL</div>
+      <div class="scroll-mark"><span></span>SCROLL TO DESCEND</div>
+    </section>
+
+    <section class="scene scene--eye" aria-label="Глаз">
+      <div class="scene__meta"><span>02 — 06</span><span>OBSERVATION</span></div>
+      <p class="side-caption side-caption--left">IT SEES<br>THROUGH YOU</p>
+      <div class="eye-wrap">
+        <div class="eye-halo"></div>
+        <img class="eye-art" src="./images/eye.svg" alt="Абстрактный глаз, смотрящий из цифрового шума">
+        <span class="eye-cross eye-cross--one"></span><span class="eye-cross eye-cross--two"></span>
+      </div>
+      <p class="eye-label">FIG. 01 <span>— THE WATCHER</span></p>
+    </section>
+
+    <section class="scene scene--camera" aria-label="Камера">
+      <div class="scene__meta"><span>03 — 06</span><span>RECORDING IN PROGRESS</span></div>
+      <div class="camera-copy">
+        <p class="eyebrow">YOU ARE NOT ALONE</p>
+        <h2>EVERY<br><em>FRAME</em><br>IS WATCHED.</h2>
+      </div>
+      <img class="camera-art" src="./images/camera.svg" alt="Стилизованная камера наблюдения">
+      <div class="rec"><i></i> REC <span>00:00:27:16</span></div>
+      <div class="target target--a"></div><div class="target target--b"></div>
+    </section>
+
+    <section class="scene scene--symbols" aria-label="Символы">
+      <div class="scene__meta"><span>04 — 06</span><span>FRAGMENTS OF A SYSTEM</span></div>
+      <div class="symbol-grid" aria-hidden="true">
+        <span class="symbol symbol--circle">◉</span><span class="symbol symbol--cross">✳</span>
+        <span class="symbol symbol--eye">◉</span><span class="symbol symbol--triangle">△</span>
+        <span class="symbol symbol--square">▧</span><span class="symbol symbol--star">✳</span>
+      </div>
+      <p class="symbols-title">NOTHING<br>IS <span>RANDOM</span></p>
+      <p class="symbols-foot">PATTERN RECOGNITION / 04.06</p>
+    </section>
+
+    <section class="scene scene--void" aria-label="Цифровая пустота">
+      <div class="scene__meta"><span>05 — 06</span><span>ERROR IS A LANGUAGE</span></div>
+      <div class="void-ring void-ring--outer"></div><div class="void-ring void-ring--inner"></div>
+      <div class="void-core">404</div>
+      <p class="void-caption">REALITY NOT FOUND</p>
+      <div class="void-coordinate">51°30'26.4"N<br>00°07'39.0"W</div>
+    </section>
+
+    <footer class="scene scene--outro">
+      <div class="scene__meta"><span>06 — 06</span><span>END OF TRANSMISSION</span></div>
+      <div class="outro-copy">
+        <p class="eyebrow">THE END IS THE BEGINNING</p>
+        <h2>WAKE<br><span>UP.</span></h2>
+        <p class="outro-copy__small">OR KEEP LOOKING.</p>
+      </div>
+      <div class="footer-line"><span>MOROK © 2026</span><span>STAY AWARE — STAY AWAKE</span><span>END_</span></div>
+    </footer>
+    <div class="scanline" aria-hidden="true"></div>
+  </main>
+  <script src="./script.js" defer></script>
+</body>
+</html>
