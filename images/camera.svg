@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 440" width="620" height="440" fill="none">
+<defs><linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eee"/><stop offset=".45" stop-color="#555"/><stop offset="1" stop-color="#111"/></linearGradient><filter id="redglow"><feGaussianBlur stdDeviation="10"/></filter></defs>
+<path d="M100 135 205 72h175l70 63h70v220H100V135Z" fill="#090909" stroke="#aaa" stroke-width="3"/>
+<path d="m205 72 26-35h130l19 35" fill="url(#metal)" stroke="#ddd" stroke-width="3"/>
+<path d="M100 135h420v220H100z" fill="#151515" stroke="#666" stroke-width="3"/>
+<circle cx="310" cy="245" r="112" fill="#050505" stroke="#aaa" stroke-width="7"/>
+<circle cx="310" cy="245" r="83" fill="#151515" stroke="#ff263b" stroke-width="5"/>
+<circle cx="310" cy="245" r="60" fill="#020202" stroke="#555" stroke-width="3"/>
+<circle cx="310" cy="245" r="29" fill="#1d070b"/>
+<circle cx="290" cy="225" r="14" fill="#fff" opacity=".5"/>
+<circle cx="310" cy="245" r="91" stroke="#ff263b" stroke-width="14" opacity=".2" filter="url(#redglow)"/>
+<circle cx="468" cy="166" r="9" fill="#ff263b"/><circle cx="468" cy="166" r="19" stroke="#ff263b" opacity=".5"/>
+<path d="M130 160h65M130 180h40M425 330h70" stroke="#eee" stroke-width="2" opacity=".4"/>
+<path d="M145 355v35h330v-35" stroke="#777" stroke-width="3"/>
+<path d="M240 390v22m140-22v22" stroke="#777" stroke-width="6"/>
+</svg>
